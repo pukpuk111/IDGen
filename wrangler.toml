@@ -1,0 +1,6 @@
+name = "sparkling-bread-0fbf" # можете оставить своё имя
+compatibility_date = "2025-04-01" # или более поздняя дата
+
+[assets]
+directory = "./dist"
+not_found_handling = "single-page-application"
